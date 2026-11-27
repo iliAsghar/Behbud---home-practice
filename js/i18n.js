@@ -2,7 +2,7 @@
   const HP = (window.HP = window.HP || {});
   HP.i18n = {
     en: {
-      skip: 'Skip to content', brand: 'Home Practice', 'nav.label': 'Main navigation', 'nav.home': 'Home', 'nav.plan': 'Plan', 'nav.progress': 'Progress', 'nav.messages': 'Messages', 'nav.patients': 'Patients', 'nav.library': 'Library',
+      skip: 'Skip to content', brand: 'Behbud', 'nav.label': 'Main navigation', 'nav.home': 'Home', 'nav.plan': 'Plan', 'nav.progress': 'Progress', 'nav.messages': 'Messages', 'nav.patients': 'Patients', 'nav.library': 'Library',
       'role.patient': 'Patient', 'role.professional': 'Professional', 'acct.label': 'Demo account', 'theme.dark': '☾ Dark', 'theme.light': '☀ Light', reset: 'Reset demo', 'reset.confirm': 'Restore the original demo data? Your changes will be lost.', 'reset.done': 'Demo data restored.',
       'confirm.title': 'Please confirm', 'confirm.yes': 'Confirm', cancel: 'Cancel', close: 'Close',
       notice: 'Prototype with fictional data — not medical advice. Patients should follow their treating professional’s instructions and contact them with any concerns. Messages are demonstrations and are not delivered to anyone.',
@@ -45,7 +45,7 @@
       'fb.diff': 'Difficulty {n}/5', 'fb.disc': 'Discomfort {n}/10'
     },
     fa: {
-      skip: 'رفتن به محتوا', brand: 'تمرین در خانه', 'nav.label': 'پیمایش اصلی', 'nav.home': 'خانه', 'nav.plan': 'برنامه', 'nav.progress': 'پیشرفت', 'nav.messages': 'پیام‌ها', 'nav.patients': 'بیماران', 'nav.library': 'کتابخانه',
+      skip: 'رفتن به محتوا', brand: 'بهبود', 'nav.label': 'پیمایش اصلی', 'nav.home': 'خانه', 'nav.plan': 'برنامه', 'nav.progress': 'پیشرفت', 'nav.messages': 'پیام‌ها', 'nav.patients': 'بیماران', 'nav.library': 'کتابخانه',
       'role.patient': 'بیمار', 'role.professional': 'متخصص', 'acct.label': 'حساب نمایشی', 'theme.dark': '☾ تیره', 'theme.light': '☀ روشن', reset: 'بازنشانی نمایش', 'reset.confirm': 'داده‌های نمایشی اولیه بازگردانده شود؟ تغییرات شما از بین می‌رود.', 'reset.done': 'داده‌های نمایشی بازگردانده شد.',
       'confirm.title': 'لطفاً تأیید کنید', 'confirm.yes': 'تأیید', cancel: 'انصراف', close: 'بستن',
       notice: 'نمونهٔ آزمایشی با داده‌های ساختگی — توصیهٔ پزشکی نیست. بیماران باید دستورهای متخصص درمانگر خود را دنبال کنند و در صورت نگرانی با او تماس بگیرند. پیام‌ها نمایشی هستند و به کسی ارسال نمی‌شوند.',
